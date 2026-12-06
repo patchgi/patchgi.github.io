@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/197309",
-  "fetchedAt": "2026-12-05T05:01:26.364Z",
+  "fetchedAt": "2026-12-06T04:42:54.031Z",
   "decks": [
+    {
+      "deckId": "Hgg96N-uMpQ7h-nn9LLg",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Hgg96N-uMpQ7h-nn9LLg.png",
+      "date": "2026-12-05",
+      "venue": "ブックオフ 相模大野店（神奈川）"
+    },
     {
       "deckId": "x4xcxY-5tISNV-GJ8YJx",
       "rank": "TOP8",

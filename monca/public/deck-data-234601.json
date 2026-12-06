@@ -1,7 +1,119 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-05T05:01:27.479Z",
+  "fetchedAt": "2026-12-06T04:42:55.074Z",
   "decks": [
+    {
+      "deckId": "nnNg6n-pj4fTZ-Lnn9Ng",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nnNg6n-pj4fTZ-Lnn9Ng.png",
+      "date": "2026-12-05",
+      "venue": "CARDSHOPラリアット！（宮崎）"
+    },
+    {
+      "deckId": "488cGx-ydzkKH-8D4xc8",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/488cGx-ydzkKH-8D4xc8.png",
+      "date": "2026-12-05",
+      "venue": "GIRAFULLなんば店（大阪）-2"
+    },
+    {
+      "deckId": "XypMy3-4jopOH-RMXy3y",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/XypMy3-4jopOH-RMXy3y.png",
+      "date": "2026-12-05",
+      "venue": "オレタン福岡天神店（福岡）"
+    },
+    {
+      "deckId": "RyppMp-jYbDIh-y2SEyy",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RyppMp-jYbDIh-y2SEyy.png",
+      "date": "2026-12-05",
+      "venue": "TSUTAYA富士八幡町店（静岡）"
+    },
+    {
+      "deckId": "HLnLgL-IonlWg-n9QniL",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/HLnLgL-IonlWg-n9QniL.png",
+      "date": "2026-12-05",
+      "venue": "TSUTAYA富士八幡町店（静岡）"
+    },
+    {
+      "deckId": "NLnQ9L-jP0Spd-gQggng",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/NLnQ9L-jP0Spd-gQggng.png",
+      "date": "2026-12-05",
+      "venue": "北国書林 松任店（石川）"
+    },
+    {
+      "deckId": "2RyMpM-yhOufk-ppyyS3",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/2RyMpM-yhOufk-ppyyS3.png",
+      "date": "2026-12-05",
+      "venue": "BOOKOFF 248号西友岡崎店（愛知）"
+    },
+    {
+      "deckId": "8DcGJ8-HFvbUe-8xYxcJ",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8DcGJ8-HFvbUe-8xYxcJ.png",
+      "date": "2026-12-05",
+      "venue": "BOOKOFF 248号西友岡崎店（愛知）"
+    },
+    {
+      "deckId": "Q99H6g-E6HwJF-nNnLgg",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Q99H6g-E6HwJF-nNnLgg.png",
+      "date": "2026-12-05",
+      "venue": "シーガル郡山店（福島）"
+    },
+    {
+      "deckId": "p3XMyM-OWvzCF-3pMSyR",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/p3XMyM-OWvzCF-3pMSyR.png",
+      "date": "2026-12-05",
+      "venue": "バトロコ 盛岡大通（岩手）"
+    },
+    {
+      "deckId": "2yy22y-eZzhfl-UMyyRp",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/2yy22y-eZzhfl-UMyyRp.png",
+      "date": "2026-12-05",
+      "venue": "ブックオフ 溝ノ口店（神奈川）"
+    },
+    {
+      "deckId": "MEXM2R-9B8vqL-yyypy2",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MEXM2R-9B8vqL-yyypy2.png",
+      "date": "2026-12-05",
+      "venue": "トレカショップKCC（埼玉）"
+    },
+    {
+      "deckId": "k1wbFk-bgFLwY-VvFFkk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/k1wbFk-bgFLwY-VvFFkk.png",
+      "date": "2026-12-05",
+      "venue": "トレカショップKCC（埼玉）"
+    },
+    {
+      "deckId": "ngngPQ-MZP0Kw-nNgLQ9",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ngngPQ-MZP0Kw-nNgLQ9.png",
+      "date": "2026-12-05",
+      "venue": "バトスタ長野駅前店（長野）"
+    },
+    {
+      "deckId": "kFFkwV-lO411t-V5kfVb",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kFFkwV-lO411t-V5kfVb.png",
+      "date": "2026-12-05",
+      "venue": "バトスタ長野駅前店（長野）"
+    },
+    {
+      "deckId": "5VFkkf-nTvzvp-5FdbFV",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/5VFkkf-nTvzvp-5FdbFV.png",
+      "date": "2026-12-05",
+      "venue": "トイニティ長岡E・PLAZA店（新潟）"
+    },
     {
       "deckId": "LL9n6L-3ETkm4-QgLPnQ",
       "rank": "TOP8",

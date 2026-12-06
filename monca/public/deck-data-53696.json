@@ -1,7 +1,77 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-05T05:01:27.703Z",
+  "fetchedAt": "2026-12-06T04:42:55.258Z",
   "decks": [
+    {
+      "deckId": "kbVk15-VNmqPT-FFkFfk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kbVk15-VNmqPT-FFkFfk.png",
+      "date": "2026-12-05",
+      "venue": "ゲームセンターRX（長崎）"
+    },
+    {
+      "deckId": "gQnnHn-rlJeqX-NngL9Q",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gQnnHn-rlJeqX-NngL9Q.png",
+      "date": "2026-12-05",
+      "venue": "北国書林 松任店（石川）"
+    },
+    {
+      "deckId": "pRyM2y-6QIdzC-pMUR2y",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pRyM2y-6QIdzC-pMUR2y.png",
+      "date": "2026-12-05",
+      "venue": "北国書林 松任店（石川）"
+    },
+    {
+      "deckId": "pypRy2-rMKqC7-2MMSES",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pypRy2-rMKqC7-2MMSES.png",
+      "date": "2026-12-05",
+      "venue": "北国書林 松任店（石川）"
+    },
+    {
+      "deckId": "Lng9NL-gKwjI4-HH9gnP",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Lng9NL-gKwjI4-HH9gnP.png",
+      "date": "2026-12-05",
+      "venue": "バトロコ 水戸駅前（茨城）"
+    },
+    {
+      "deckId": "MUpRpy-rO79nE-SyMMpR",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MUpRpy-rO79nE-SyMMpR.png",
+      "date": "2026-12-05",
+      "venue": "BOOKOFF 248号西友岡崎店（愛知）"
+    },
+    {
+      "deckId": "9QNnLL-M0zYLo-NnnngQ",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9QNnLL-M0zYLo-NnnngQ.png",
+      "date": "2026-12-05",
+      "venue": "ブックオフ 相模大野店（神奈川）"
+    },
+    {
+      "deckId": "gHQgn9-HxwNLH-LnQgnQ",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gHQgn9-HxwNLH-LnQgnQ.png",
+      "date": "2026-12-05",
+      "venue": "バトロコ 盛岡大通（岩手）"
+    },
+    {
+      "deckId": "kkFkk5-yjyEfB-vkVbvd",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkFkk5-yjyEfB-vkVbvd.png",
+      "date": "2026-12-05",
+      "venue": "トレカショップKCC（埼玉）"
+    },
+    {
+      "deckId": "QLQN9g-0KADL8-Q9ngnN",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/QLQN9g-0KADL8-Q9ngnN.png",
+      "date": "2026-12-05",
+      "venue": "三洋堂書店 乙川店（愛知）"
+    },
     {
       "deckId": "H9nQHL-jnUgy9-nLnLL6",
       "rank": "TOP8",
