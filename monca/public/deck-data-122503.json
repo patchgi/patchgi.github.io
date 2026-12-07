@@ -1,7 +1,105 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-06T04:42:53.623Z",
+  "fetchedAt": "2026-12-07T05:00:19.531Z",
   "decks": [
+    {
+      "deckId": "G4cxGc-T1vQcr-8K8Kc8",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/G4cxGc-T1vQcr-8K8Kc8.png",
+      "date": "2026-12-06",
+      "venue": "アリオン皆生店（鳥取）"
+    },
+    {
+      "deckId": "bfVVVF-v60WDS-bkFVdk",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/bfVVVF-v60WDS-bkFVdk.png",
+      "date": "2026-12-06",
+      "venue": "カードショップホビビ（愛知）"
+    },
+    {
+      "deckId": "HigQnL-fe8iv3-nQ9LQn",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/HigQnL-fe8iv3-nQ9LQn.png",
+      "date": "2026-12-06",
+      "venue": "カードショップホビビ（愛知）"
+    },
+    {
+      "deckId": "ppySyR-ydzhcu-ypSMyy",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ppySyR-ydzhcu-ypSMyy.png",
+      "date": "2026-12-06",
+      "venue": "フルコンプ 八王子本店（東京）"
+    },
+    {
+      "deckId": "RMSXyX-OhjKR2-ypSyRy",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RMSXyX-OhjKR2-ypSyRy.png",
+      "date": "2026-12-06",
+      "venue": "TSUTAYA 宇都宮インターパークビレッジ店（栃木）"
+    },
+    {
+      "deckId": "FkVVb5-MGYuvf-5bkFFk",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/FkVVb5-MGYuvf-5bkFFk.png",
+      "date": "2026-12-06",
+      "venue": "オレタン松山店（愛媛）"
+    },
+    {
+      "deckId": "kbVFkF-ezNCBk-kdVkVk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kbVFkF-ezNCBk-kdVkVk.png",
+      "date": "2026-12-06",
+      "venue": "オレタン松山店（愛媛）"
+    },
+    {
+      "deckId": "1kFFv5-4NOHgZ-VbvkdF",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/1kFFv5-4NOHgZ-VbvkdF.png",
+      "date": "2026-12-06",
+      "venue": "フルコンプ札幌駅前店（北海道）"
+    },
+    {
+      "deckId": "MEyMyR-JPGL8H-MRpp2U",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MEyMyR-JPGL8H-MRpp2U.png",
+      "date": "2026-12-06",
+      "venue": "トレカワールド 小倉駅前店（福岡）-2"
+    },
+    {
+      "deckId": "RyyMR2-bQYdF9-yUpypS",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RyyMR2-bQYdF9-yUpypS.png",
+      "date": "2026-12-06",
+      "venue": "トレカワールド 小倉駅前店（福岡）-2"
+    },
+    {
+      "deckId": "1bkFVV-fR32Sx-VbFwkV",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/1bkFVV-fR32Sx-VbFwkV.png",
+      "date": "2026-12-06",
+      "venue": "カードショップ＠ほ～む。（宮崎）"
+    },
+    {
+      "deckId": "kkbkkF-M91qDv-VfVbvk",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkbkkF-M91qDv-VfVbvk.png",
+      "date": "2026-12-06",
+      "venue": "ブックオフ 西尾下町店（愛知）"
+    },
+    {
+      "deckId": "pSy2y2-qFwVpO-UyMXyR",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pSy2y2-qFwVpO-UyMXyR.png",
+      "date": "2026-12-06",
+      "venue": "ブックオフ 西尾下町店（愛知）"
+    },
+    {
+      "deckId": "VkVbkk-llpxN2-Vk1VVV",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VkVbkk-llpxN2-Vk1VVV.png",
+      "date": "2026-12-05",
+      "venue": "宝島 高蔵寺店（愛知）-2"
+    },
     {
       "deckId": "88GG8c-1Tx4t2-GKKxK8",
       "rank": "TOP8",

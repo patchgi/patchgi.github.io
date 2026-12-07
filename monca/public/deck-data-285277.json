@@ -1,7 +1,35 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/285277",
-  "fetchedAt": "2026-12-06T04:42:54.663Z",
+  "fetchedAt": "2026-12-07T05:00:20.475Z",
   "decks": [
+    {
+      "deckId": "MURppy-FYbd8W-R3RMpy",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MURppy-FYbd8W-R3RMpy.png",
+      "date": "2026-12-06",
+      "venue": "BOOKOFF東千葉祐光店（千葉）"
+    },
+    {
+      "deckId": "ypRRpp-ZAgCeV-Mpypy2",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ypRRpp-ZAgCeV-Mpypy2.png",
+      "date": "2026-12-06",
+      "venue": "遊ING浜町店（長崎）"
+    },
+    {
+      "deckId": "G4c8JY-4mN0Gm-x88x4J",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/G4c8JY-4mN0Gm-x88x4J.png",
+      "date": "2026-12-06",
+      "venue": "TSUTAYAレイクタウン（埼玉）"
+    },
+    {
+      "deckId": "ypRySy-uaVvlg-SMpMpy",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ypRySy-uaVvlg-SMpMpy.png",
+      "date": "2026-12-06",
+      "venue": "TSUTAYAレイクタウン（埼玉）"
+    },
     {
       "deckId": "2pRUy2-UHXCIW-MMySUp",
       "rank": "TOP8",

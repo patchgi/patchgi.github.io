@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-06T04:42:54.441Z",
+  "fetchedAt": "2026-12-07T05:00:20.273Z",
   "decks": [
+    {
+      "deckId": "xxD8YJ-BiELtg-8Gcx8Y",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xxD8YJ-BiELtg-8Gcx8Y.png",
+      "date": "2026-12-06",
+      "venue": "トレカワールド 小倉駅前店（福岡）-2"
+    },
+    {
+      "deckId": "My3ppR-U6kIB8-MSMypS",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/My3ppR-U6kIB8-MSMypS.png",
+      "date": "2026-12-06",
+      "venue": "アリオン皆生店（鳥取）"
+    },
+    {
+      "deckId": "V1Fbk1-iwnDcc-VfkbkF",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/V1Fbk1-iwnDcc-VfkbkF.png",
+      "date": "2026-12-06",
+      "venue": "トイコンプ高槻店（大阪）"
+    },
     {
       "deckId": "V5fbkk-vgMOBL-FVkbfk",
       "rank": "TOP4",

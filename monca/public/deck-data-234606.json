@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234606",
-  "fetchedAt": "2026-12-06T04:42:55.466Z",
+  "fetchedAt": "2026-12-07T05:00:21.192Z",
   "decks": [
+    {
+      "deckId": "ERppSE-NlB0ea-My2Mpy",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ERppSE-NlB0ea-My2Mpy.png",
+      "date": "2026-12-06",
+      "venue": "BOOKOFF和歌山国体道路店（和歌山）"
+    },
+    {
+      "deckId": "ESMSUy-LK8Ccq-yyyRMp",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ESMSUy-LK8Ccq-yyyRMp.png",
+      "date": "2026-12-06",
+      "venue": "オレタン松山店（愛媛）"
+    },
+    {
+      "deckId": "yM2Myp-zeVjTQ-pRMyyU",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yM2Myp-zeVjTQ-pRMyyU.png",
+      "date": "2026-12-06",
+      "venue": "TSUTAYAそよら成田ニュータウン（千葉）"
+    },
     {
       "deckId": "kkbfFv-DyQWT9-F5Vvkk",
       "rank": "TOP8",

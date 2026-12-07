@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/287934",
-  "fetchedAt": "2026-12-06T04:42:54.246Z",
+  "fetchedAt": "2026-12-07T05:00:20.101Z",
   "decks": [
+    {
+      "deckId": "VV5kwd-m3neUj-FkkVvb",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VV5kwd-m3neUj-FkkVvb.png",
+      "date": "2026-12-06",
+      "venue": "竜星の嵐 名古屋店（愛知）"
+    },
     {
       "deckId": "xD8JDK-8UbzDi-8cxG4Y",
       "rank": "TOP8",
