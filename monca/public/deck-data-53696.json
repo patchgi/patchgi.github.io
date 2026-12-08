@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-07T05:00:21.008Z",
+  "fetchedAt": "2026-12-08T08:55:28.640Z",
   "decks": [
+    {
+      "deckId": "g9H6Ln-NaBU4L-QnnPnN",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/g9H6Ln-NaBU4L-QnnPnN.png",
+      "date": "2026-12-08",
+      "venue": "Torecacamp大須店（愛知）"
+    },
+    {
+      "deckId": "8G8xc8-W53lqW-YYccJ4",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8G8xc8-W53lqW-YYccJ4.png",
+      "date": "2026-12-07",
+      "venue": "秋葉原チェルモ（東京）"
+    },
+    {
+      "deckId": "Vkbkkk-Rw35Lt-dVVbFk",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Vkbkkk-Rw35Lt-dVVbFk.png",
+      "date": "2026-12-07",
+      "venue": "秋葉原チェルモ（東京）"
+    },
     {
       "deckId": "FVVVkk-ABarV7-vbVfbd",
       "rank": "TOP8",

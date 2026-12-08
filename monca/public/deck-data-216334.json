@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-07T05:00:20.273Z",
+  "fetchedAt": "2026-12-08T08:55:26.698Z",
   "decks": [
+    {
+      "deckId": "RyMyyS-GQOy5U-RpypEU",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RyMyyS-GQOy5U-RpypEU.png",
+      "date": "2026-12-07",
+      "venue": "BOOKOFF 307号枚方池之宮店（大阪）"
+    },
+    {
+      "deckId": "RXySpM-jr7Pvl-UMRyXy",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RXySpM-jr7Pvl-UMRyXy.png",
+      "date": "2026-12-07",
+      "venue": "ドラゴンスター秋葉原駅前店（東京）"
+    },
+    {
+      "deckId": "LggL9L-NZeKhK-NgHn6n",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LggL9L-NZeKhK-NgHn6n.png",
+      "date": "2026-12-07",
+      "venue": "ドラゴンスター秋葉原駅前店（東京）"
+    },
     {
       "deckId": "xxD8YJ-BiELtg-8Gcx8Y",
       "rank": "TOP8",
