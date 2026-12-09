@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-08T08:55:28.477Z",
+  "fetchedAt": "2026-12-09T08:23:54.032Z",
   "decks": [
+    {
+      "deckId": "kkwFbF-QFXmBx-k5VF1F",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkwFbF-QFXmBx-k5VF1F.png",
+      "date": "2026-12-08",
+      "venue": "青馬堂矢向店（神奈川）"
+    },
     {
       "deckId": "FF5bVk-evjcxB-Fkk115",
       "rank": "TOP8",
