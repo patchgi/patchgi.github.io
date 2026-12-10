@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/197309",
-  "fetchedAt": "2026-12-09T08:23:53.226Z",
+  "fetchedAt": "2026-12-10T11:55:44.801Z",
   "decks": [
+    {
+      "deckId": "LNgHLn-w2pMMg-ni69ig",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LNgHLn-w2pMMg-ni69ig.png",
+      "date": "2026-12-10",
+      "venue": "秋葉原チェルモ（東京）"
+    },
+    {
+      "deckId": "yRMyXy-ULHNCf-UpSp3M",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yRMyXy-ULHNCf-UpSp3M.png",
+      "date": "2026-12-10",
+      "venue": "ドラゴンスター日本橋3号店（大阪）"
+    },
+    {
+      "deckId": "L6LnLn-NXEL3N-999nLL",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/L6LnLn-NXEL3N-999nLL.png",
+      "date": "2026-12-09",
+      "venue": "ドラゴンスター日本橋2号店（大阪）"
+    },
     {
       "deckId": "yMy2MR-xYG1B7-Epyp2M",
       "rank": "準優勝",

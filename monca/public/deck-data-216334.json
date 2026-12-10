@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-09T08:23:53.539Z",
+  "fetchedAt": "2026-12-10T11:55:45.134Z",
   "decks": [
+    {
+      "deckId": "cJc88x-tSI5BD-aGxYcY",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/cJc88x-tSI5BD-aGxYcY.png",
+      "date": "2026-12-09",
+      "venue": "BOOKOFF54号広島八木店（広島）"
+    },
     {
       "deckId": "RyMyyS-GQOy5U-RpypEU",
       "rank": "準優勝",
