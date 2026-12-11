@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-10T11:55:45.134Z",
+  "fetchedAt": "2026-12-11T12:40:15.633Z",
   "decks": [
+    {
+      "deckId": "VvFbvb-nJhmYn-kkVFkV",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VvFbvb-nJhmYn-kkVFkV.png",
+      "date": "2026-12-10",
+      "venue": "ドラゴンスター町田店（東京）"
+    },
     {
       "deckId": "cJc88x-tSI5BD-aGxYcY",
       "rank": "TOP4",

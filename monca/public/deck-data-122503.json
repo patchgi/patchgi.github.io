@@ -1,7 +1,21 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-10T11:55:44.456Z",
+  "fetchedAt": "2026-12-11T12:40:14.755Z",
   "decks": [
+    {
+      "deckId": "nn6ngn-zc95NC-ng9gPL",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nn6ngn-zc95NC-ng9gPL.png",
+      "date": "2026-12-11",
+      "venue": "竜星のPAO 大宮店（埼玉）"
+    },
+    {
+      "deckId": "yMMySS-XkcMIX-pURpy3",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yMMySS-XkcMIX-pURpy3.png",
+      "date": "2026-12-10",
+      "venue": "Card Secret（東京）"
+    },
     {
       "deckId": "x8GYGx-FrSnK3-Kc888a",
       "rank": "TOP4",
