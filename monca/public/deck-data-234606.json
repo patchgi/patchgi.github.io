@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234606",
-  "fetchedAt": "2026-12-11T12:40:16.758Z",
+  "fetchedAt": "2026-12-12T12:50:41.341Z",
   "decks": [
+    {
+      "deckId": "Lgnnng-CKaI0Z-LnLLN9",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Lgnnng-CKaI0Z-LnLLN9.png",
+      "date": "2026-12-12",
+      "venue": "BOOKOFF 1号四日市日永店（三重）"
+    },
+    {
+      "deckId": "MSyyR3-TRoERU-M2M2RM",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MSyyR3-TRoERU-M2M2RM.png",
+      "date": "2026-12-12",
+      "venue": "BOOKOFF 248号西友岡崎店（愛知）"
+    },
+    {
+      "deckId": "Kx8xD8-ViQarN-xKGx8c",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Kx8xD8-ViQarN-xKGx8c.png",
+      "date": "2026-12-12",
+      "venue": "ブックオフプラス佐賀南部バイパス店（佐賀）"
+    },
     {
       "deckId": "ERppSE-NlB0ea-My2Mpy",
       "rank": "TOP8",

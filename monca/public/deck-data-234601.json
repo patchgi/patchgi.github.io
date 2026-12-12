@@ -1,7 +1,70 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-11T12:40:16.328Z",
+  "fetchedAt": "2026-12-12T12:50:40.891Z",
   "decks": [
+    {
+      "deckId": "2yRyS3-ViYo8Y-ppXMMR",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/2yRyS3-ViYo8Y-ppXMMR.png",
+      "date": "2026-12-12",
+      "venue": "【CARDBOX】下関店（山口）"
+    },
+    {
+      "deckId": "kkVbFk-NTf2AP-w5bVFb",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkVbFk-NTf2AP-w5bVFb.png",
+      "date": "2026-12-12",
+      "venue": "カードショップリドル京急蒲田店（東京）"
+    },
+    {
+      "deckId": "9nnLNn-5hyy7r-HLNngQ",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9nnLNn-5hyy7r-HLNngQ.png",
+      "date": "2026-12-12",
+      "venue": "WonderGOO PLUS つくば店（茨城）"
+    },
+    {
+      "deckId": "kfkbkd-OzA13U-kVkVVf",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kfkbkd-OzA13U-kVkVVf.png",
+      "date": "2026-12-12",
+      "venue": "TSUTAYA嵐山店（埼玉）"
+    },
+    {
+      "deckId": "XyMMyM-PMdWft-MR3ypy",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/XyMMyM-PMdWft-MR3ypy.png",
+      "date": "2026-12-12",
+      "venue": "TSUTAYA嵐山店（埼玉）"
+    },
+    {
+      "deckId": "9nLLin-zHzBNP-LLgiLn",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9nLLin-zHzBNP-LLgiLn.png",
+      "date": "2026-12-12",
+      "venue": "BOOKOFF町田中央通り店（東京）"
+    },
+    {
+      "deckId": "SpMyRS-wNAweb-SyyMM2",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/SpMyRS-wNAweb-SyyMM2.png",
+      "date": "2026-12-12",
+      "venue": "三洋堂書店 新開橋店（愛知）"
+    },
+    {
+      "deckId": "y2yMMM-LUuNhC-S3MXRy",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/y2yMMM-LUuNhC-S3MXRy.png",
+      "date": "2026-12-12",
+      "venue": "三洋堂書店 新開橋店（愛知）"
+    },
+    {
+      "deckId": "vbVkVV-PDmtj1-FkFkkV",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/vbVkVV-PDmtj1-FkFkkV.png",
+      "date": "2026-12-11",
+      "venue": "オレタン福岡天神店（福岡）"
+    },
     {
       "deckId": "g69LiQ-6UFhEx-nPHLgn",
       "rank": "TOP4",

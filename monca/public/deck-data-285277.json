@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/285277",
-  "fetchedAt": "2026-12-11T12:40:15.894Z",
+  "fetchedAt": "2026-12-12T12:50:40.452Z",
   "decks": [
+    {
+      "deckId": "MMyMMy-8XehAS-MMMRy3",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MMyMMy-8XehAS-MMMRy3.png",
+      "date": "2026-12-12",
+      "venue": "バトロコ 高崎駅前（群馬）"
+    },
+    {
+      "deckId": "vbkFVk-2zQz50-kkkV1V",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/vbkFVk-2zQz50-kkkV1V.png",
+      "date": "2026-12-12",
+      "venue": "ビデオ100（徳島）"
+    },
+    {
+      "deckId": "x8D488-Kn0PKy-xGGa8x",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/x8D488-Kn0PKy-xGGa8x.png",
+      "date": "2026-12-12",
+      "venue": "竜のしっぽ 大阪梅田店（大阪）"
+    },
     {
       "deckId": "MURppy-FYbd8W-R3RMpy",
       "rank": "TOP8",
