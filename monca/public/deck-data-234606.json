@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234606",
-  "fetchedAt": "2026-12-12T12:50:41.341Z",
+  "fetchedAt": "2026-12-13T10:40:22.490Z",
   "decks": [
+    {
+      "deckId": "pMyXEy-zQX7fG-MMyy2R",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pMyXEy-zQX7fG-MMyy2R.png",
+      "date": "2026-12-12",
+      "venue": "カードボックス京都店（京都）"
+    },
+    {
+      "deckId": "c8Gcx4-24jrAy-xc8Y88",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/c8Gcx4-24jrAy-xc8Y88.png",
+      "date": "2026-12-12",
+      "venue": "バトロコミニ十和田店（青森）"
+    },
+    {
+      "deckId": "Q9LQnn-jjeu6v-nLgLPi",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Q9LQnn-jjeu6v-nLgLPi.png",
+      "date": "2026-12-12",
+      "venue": "Duel Stade Ganryu本庄店（埼玉）"
+    },
     {
       "deckId": "Lgnnng-CKaI0Z-LnLLN9",
       "rank": "TOP4",

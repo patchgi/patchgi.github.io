@@ -1,7 +1,35 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-12T12:50:40.208Z",
+  "fetchedAt": "2026-12-13T10:40:18.586Z",
   "decks": [
+    {
+      "deckId": "MppMyy-OOpjCt-SRyXSS",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MppMyy-OOpjCt-SRyXSS.png",
+      "date": "2026-12-13",
+      "venue": "BOOKOFFPLUS アミューあつぎ店（神奈川）"
+    },
+    {
+      "deckId": "RMMEyU-Pg5gQN-pyXyy2",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RMMEyU-Pg5gQN-pyXyy2.png",
+      "date": "2026-12-13",
+      "venue": "BOOKOFF奈良法華寺店（奈良）"
+    },
+    {
+      "deckId": "GJY8xx-KiMQng-YcJ4xx",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/GJY8xx-KiMQng-YcJ4xx.png",
+      "date": "2026-12-13",
+      "venue": "BOOKOFF イオン橋本（神奈川）"
+    },
+    {
+      "deckId": "nNQLnL-B9xvnQ-g9NNgL",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nNQLnL-B9xvnQ-g9NNgL.png",
+      "date": "2026-12-13",
+      "venue": "バトロコ 柏駅前（千葉）"
+    },
     {
       "deckId": "S2MyEy-HI1yBi-SRMpUS",
       "rank": "TOP8",

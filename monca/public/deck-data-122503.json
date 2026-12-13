@@ -1,7 +1,42 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-12T12:50:39.298Z",
+  "fetchedAt": "2026-12-13T10:40:17.267Z",
   "decks": [
+    {
+      "deckId": "MMppyy-pMXGeE-RX33XS",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MMppyy-pMXGeE-RX33XS.png",
+      "date": "2026-12-13",
+      "venue": "バトロコ 水戸駅前（茨城）"
+    },
+    {
+      "deckId": "8DDD8G-TQvBBT-xc4xc8",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8DDD8G-TQvBBT-xc4xc8.png",
+      "date": "2026-12-13",
+      "venue": "ブックオフららぽーとTOKYO-BAY（千葉）"
+    },
+    {
+      "deckId": "LNQLLg-pPcNA8-nLnNQ9",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LNQLLg-pPcNA8-nLnNQ9.png",
+      "date": "2026-12-13",
+      "venue": "ビデオ100（徳島）"
+    },
+    {
+      "deckId": "FvkvkV-KhIXg8-bdvfVF",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/FvkvkV-KhIXg8-bdvfVF.png",
+      "date": "2026-12-13",
+      "venue": "TSUTAYA 函館白鳥店（北海道）"
+    },
+    {
+      "deckId": "gPLnnn-eOxfcY-nn9Lng",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gPLnnn-eOxfcY-nn9Lng.png",
+      "date": "2026-12-13",
+      "venue": "TSUTAYA 函館白鳥店（北海道）"
+    },
     {
       "deckId": "MMyXyM-WtUqyu-RXUyM3",
       "rank": "TOP4",
