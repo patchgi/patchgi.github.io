@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-13T10:40:18.586Z",
+  "fetchedAt": "2026-12-14T11:24:23.247Z",
   "decks": [
+    {
+      "deckId": "nP9Lnn-lm12GK-nLNLLn",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nP9Lnn-lm12GK-nLNLLn.png",
+      "date": "2026-12-13",
+      "venue": "GIRAFULLなんば店（大阪）-1"
+    },
     {
       "deckId": "MppMyy-OOpjCt-SRyXSS",
       "rank": "TOP4",

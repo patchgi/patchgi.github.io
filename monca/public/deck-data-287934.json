@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/287934",
-  "fetchedAt": "2026-12-13T10:40:17.828Z",
+  "fetchedAt": "2026-12-14T11:24:23.088Z",
   "decks": [
+    {
+      "deckId": "nNLn9N-1oAEux-gHigLH",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nNLn9N-1oAEux-gHigLH.png",
+      "date": "2026-12-13",
+      "venue": "竜星のPAO町田店（東京）"
+    },
     {
       "deckId": "VV5kwd-m3neUj-FkkVvb",
       "rank": "準優勝",
