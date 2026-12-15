@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-14T11:24:23.905Z",
+  "fetchedAt": "2026-12-15T17:27:33.190Z",
   "decks": [
+    {
+      "deckId": "3RyMyM-crCnyR-y3ypp2",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/3RyMyM-crCnyR-y3ypp2.png",
+      "date": "2026-12-14",
+      "venue": "BOOKOFF 307号枚方池之宮店（大阪）"
+    },
     {
       "deckId": "x4Yc8x-KAtFIR-cG8xcD",
       "rank": "TOP4",
