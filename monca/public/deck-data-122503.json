@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-15T17:27:30.743Z",
+  "fetchedAt": "2026-12-16T10:29:55.593Z",
   "decks": [
+    {
+      "deckId": "G8xcx8-UWXcVX-xxx8KG",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/G8xcx8-UWXcVX-xxx8KG.png",
+      "date": "2026-12-16",
+      "venue": "ブックオフプラス佐賀南部バイパス店（佐賀）"
+    },
     {
       "deckId": "8cxc8D-LAf0T6-GJ8x8x",
       "rank": "TOP8",

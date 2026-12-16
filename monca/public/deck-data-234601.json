@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-15T17:27:33.046Z",
+  "fetchedAt": "2026-12-16T10:29:56.891Z",
   "decks": [
+    {
+      "deckId": "MMURMp-ncWAbr-MMyyMR",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MMURMp-ncWAbr-MMyyMR.png",
+      "date": "2026-12-16",
+      "venue": "ブックオフプラス佐賀南部バイパス店（佐賀）"
+    },
     {
       "deckId": "fkkFVf-FoZOxS-k5VFbk",
       "rank": "準優勝",
