@@ -1,7 +1,21 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-17T03:48:28.110Z",
+  "fetchedAt": "2026-12-18T03:01:50.751Z",
   "decks": [
+    {
+      "deckId": "6NnnQL-cibivr-ngL9L9",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/6NnnQL-cibivr-ngL9L9.png",
+      "date": "2026-12-17",
+      "venue": "ドラゴンスター日本橋3号店（大阪）"
+    },
+    {
+      "deckId": "8Y8xGx-d4p9uN-xc88JG",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8Y8xGx-d4p9uN-xc88JG.png",
+      "date": "2026-12-17",
+      "venue": "ドラゴンスター日本橋3号店（大阪）"
+    },
     {
       "deckId": "MMURMp-ncWAbr-MMyyMR",
       "rank": "準優勝",

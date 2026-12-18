@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-17T03:48:26.739Z",
+  "fetchedAt": "2026-12-18T03:01:49.102Z",
   "decks": [
+    {
+      "deckId": "xDG8cc-wpZDbG-88x8xG",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xDG8cc-wpZDbG-88x8xG.png",
+      "date": "2026-12-17",
+      "venue": "ドラゴンスター日本橋3号店（大阪）"
+    },
     {
       "deckId": "G8xcx8-UWXcVX-xxx8KG",
       "rank": "TOP4",
