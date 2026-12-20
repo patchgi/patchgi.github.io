@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/285277",
-  "fetchedAt": "2026-12-19T02:58:06.659Z",
+  "fetchedAt": "2026-12-20T02:43:14.074Z",
   "decks": [
+    {
+      "deckId": "VbwFkk-jey036-VvkVFv",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VbwFkk-jey036-VvkVFv.png",
+      "date": "2026-12-19",
+      "venue": "バトスタ長野駅前店（長野）"
+    },
     {
       "deckId": "MMXyER-OLjWIw-y3ySXM",
       "rank": "TOP8",

@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/197309",
-  "fetchedAt": "2026-12-19T02:58:06.009Z",
+  "fetchedAt": "2026-12-20T02:43:13.447Z",
   "decks": [
+    {
+      "deckId": "NngH6P-FS0PM5-in9LnL",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/NngH6P-FS0PM5-in9LnL.png",
+      "date": "2026-12-19",
+      "venue": "Wonder GOO いわき鹿島店（福島）"
+    },
     {
       "deckId": "MMMypU-NrnztF-XMRy3p",
       "rank": "TOP8",

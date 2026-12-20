@@ -1,7 +1,63 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-19T02:58:07.332Z",
+  "fetchedAt": "2026-12-20T02:43:14.748Z",
   "decks": [
+    {
+      "deckId": "X2XyMy-veJZZE-XyR2UM",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/X2XyMy-veJZZE-XyR2UM.png",
+      "date": "2026-12-19",
+      "venue": "ブックオフ 相模大野店（神奈川）"
+    },
+    {
+      "deckId": "MyRp3U-cbWuRT-SUMMy2",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MyRp3U-cbWuRT-SUMMy2.png",
+      "date": "2026-12-19",
+      "venue": "KCC（埼玉）"
+    },
+    {
+      "deckId": "gn9nLL-aNPTaO-gLnnQ6",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gn9nLL-aNPTaO-gLnnQ6.png",
+      "date": "2026-12-19",
+      "venue": "TSUTAYA AVクラブ御領店（熊本）"
+    },
+    {
+      "deckId": "MypM23-23detm-2yRMyp",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MypM23-23detm-2yRMyp.png",
+      "date": "2026-12-19",
+      "venue": "三洋堂書店 乙川店（愛知）"
+    },
+    {
+      "deckId": "MS3yEy-XD9MTz-EERMMp",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MS3yEy-XD9MTz-EERMMp.png",
+      "date": "2026-12-19",
+      "venue": "三洋堂書店 乙川店（愛知）"
+    },
+    {
+      "deckId": "nN9LiL-ipSVj7-HHnnLQ",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nN9LiL-ipSVj7-HHnnLQ.png",
+      "date": "2026-12-19",
+      "venue": "カードショップ 海賊船-starch-（岐阜）"
+    },
+    {
+      "deckId": "xKx8xK-77m7Jx-G8aGx8",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xKx8xK-77m7Jx-G8aGx8.png",
+      "date": "2026-12-19",
+      "venue": "宝島 可児店（岐阜）"
+    },
+    {
+      "deckId": "gnL9gi-yAJfh5-9Lng9n",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gnL9gi-yAJfh5-9Lng9n.png",
+      "date": "2026-12-18",
+      "venue": "VOW（滋賀）"
+    },
     {
       "deckId": "x4Yc8x-KAtFIR-cG8xcD",
       "rank": "TOP4",

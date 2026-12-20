@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-19T02:58:06.422Z",
+  "fetchedAt": "2026-12-20T02:43:13.838Z",
   "decks": [
+    {
+      "deckId": "FkVkVw-priEDb-VkbwVk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/FkVkVw-priEDb-VkbwVk.png",
+      "date": "2026-12-19",
+      "venue": "バトロコ 小山駅前（栃木）"
+    },
+    {
+      "deckId": "8x8D8J-FClEaB-DxxDGc",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8x8D8J-FClEaB-DxxDGc.png",
+      "date": "2026-12-19",
+      "venue": "TSUTAYA AVクラブ御領店（熊本）"
+    },
+    {
+      "deckId": "MMMyRR-3pQOK6-MR3ESp",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MMMyRR-3pQOK6-MR3ESp.png",
+      "date": "2026-12-19",
+      "venue": "BOOKOFF SUPER BAZZAR 東千葉祐光店（千葉）"
+    },
     {
       "deckId": "3MSMRM-fyK6AF-3pyX2y",
       "rank": "TOP8",
