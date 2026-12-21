@@ -1,7 +1,119 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-20T02:43:14.748Z",
+  "fetchedAt": "2026-12-21T02:58:47.296Z",
   "decks": [
+    {
+      "deckId": "LLn9Ln-b4bHL1-LnP6Ln",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LLn9Ln-b4bHL1-LnP6Ln.png",
+      "date": "2026-12-20",
+      "venue": "遊ING博多店（福岡）"
+    },
+    {
+      "deckId": "3ypRpy-EXIGn6-Xy2RMM",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/3ypRpy-EXIGn6-Xy2RMM.png",
+      "date": "2026-12-20",
+      "venue": "津店（三重）"
+    },
+    {
+      "deckId": "5wVkbk-5ergLj-VwdVwv",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/5wVkbk-5ergLj-VwdVwv.png",
+      "date": "2026-12-20",
+      "venue": "フルコンプ札幌駅前店（北海道）"
+    },
+    {
+      "deckId": "8KYx8x-TYV7z4-KD8GxK",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8KYx8x-TYV7z4-KD8GxK.png",
+      "date": "2026-12-20",
+      "venue": "BOOKOFF鹿児島ジョイプラザ店トレカ館（鹿児島）"
+    },
+    {
+      "deckId": "gLnnnn-TwVG4V-Ln9g6L",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gLnnnn-TwVG4V-Ln9g6L.png",
+      "date": "2026-12-20",
+      "venue": "バトロコ 柏駅前（千葉）"
+    },
+    {
+      "deckId": "LLnng9-chSU4o-9nnnQH",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LLnng9-chSU4o-9nnnQH.png",
+      "date": "2026-12-20",
+      "venue": "ブックオフ 相模大野店（神奈川）"
+    },
+    {
+      "deckId": "2yMySR-PV2SYC-yy3MEy",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/2yMySR-PV2SYC-yy3MEy.png",
+      "date": "2026-12-20",
+      "venue": "バトロコ 本厚木駅前（神奈川）"
+    },
+    {
+      "deckId": "gLngnn-4mjJS4-99LNgg",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gLngnn-4mjJS4-99LNgg.png",
+      "date": "2026-12-20",
+      "venue": "TSUTAYA 遊ING城山店（長崎）"
+    },
+    {
+      "deckId": "w5VkfF-q3Ik8H-V5kvkb",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/w5VkfF-q3Ik8H-V5kvkb.png",
+      "date": "2026-12-20",
+      "venue": "フルコンプ福岡天神店（福岡）"
+    },
+    {
+      "deckId": "kVbF1F-dR8Tc0-k5VFVv",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kVbF1F-dR8Tc0-k5VFVv.png",
+      "date": "2026-12-20",
+      "venue": "Super KaBoS 敦賀店（福井）"
+    },
+    {
+      "deckId": "9gQQgn-tWmUpP-Lg6nnQ",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9gQQgn-tWmUpP-Lg6nnQ.png",
+      "date": "2026-12-20",
+      "venue": "竜星の嵐 高松店（香川）"
+    },
+    {
+      "deckId": "kdfFFk-KUclZ8-VkbbVk",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kdfFFk-KUclZ8-VkbbVk.png",
+      "date": "2026-12-20",
+      "venue": "バトロコミニ帯広WOW店（北海道）"
+    },
+    {
+      "deckId": "bF5kFb-OYvKgX-kkFVkk",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/bF5kFb-OYvKgX-kkFVkk.png",
+      "date": "2026-12-20",
+      "venue": "玉島店（岡山）"
+    },
+    {
+      "deckId": "G8YKDx-oJCuhO-xx888x",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/G8YKDx-oJCuhO-xx888x.png",
+      "date": "2026-12-20",
+      "venue": "TSUTAYA AVクラブ太宰府店（福岡）"
+    },
+    {
+      "deckId": "kkkbwk-V2JAPO-dVvkVk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkkbwk-V2JAPO-dVvkVk.png",
+      "date": "2026-12-20",
+      "venue": "ブックオフ武蔵小金井（東京）"
+    },
+    {
+      "deckId": "VV1wkb-7pppYP-fVfF1k",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VV1wkb-7pppYP-fVfF1k.png",
+      "date": "2026-12-20",
+      "venue": "バトロコ秋田駅前店（秋田）"
+    },
     {
       "deckId": "X2XyMy-veJZZE-XyR2UM",
       "rank": "TOP4",

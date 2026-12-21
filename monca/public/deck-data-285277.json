@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/285277",
-  "fetchedAt": "2026-12-20T02:43:14.074Z",
+  "fetchedAt": "2026-12-21T02:58:46.787Z",
   "decks": [
+    {
+      "deckId": "yS2y2y-JKiR1K-R3MXyM",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yS2y2y-JKiR1K-R3MXyM.png",
+      "date": "2026-12-20",
+      "venue": "ブックオフ 西尾下町店（愛知）"
+    },
     {
       "deckId": "VbwFkk-jey036-VvkVFv",
       "rank": "優勝",

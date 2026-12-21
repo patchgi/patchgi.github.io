@@ -1,7 +1,35 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234606",
-  "fetchedAt": "2026-12-20T02:43:14.961Z",
+  "fetchedAt": "2026-12-21T02:58:47.445Z",
   "decks": [
+    {
+      "deckId": "ngL6nP-kYrTnp-nLLg9g",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ngL6nP-kYrTnp-nLLg9g.png",
+      "date": "2026-12-20",
+      "venue": "TSUTAYA 遊ING城山店（長崎）"
+    },
+    {
+      "deckId": "VFFkVk-qND0TZ-5kbkkF",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VFFkVk-qND0TZ-5kbkkF.png",
+      "date": "2026-12-20",
+      "venue": "Super KaBoS 敦賀店（福井）"
+    },
+    {
+      "deckId": "gL99in-X2jGdY-g9ngQn",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gL99in-X2jGdY-g9ngQn.png",
+      "date": "2026-12-20",
+      "venue": "バトロコ秋田駅前店（秋田）"
+    },
+    {
+      "deckId": "8DxGxG-cddLmo-a84G8x",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8DxGxG-cddLmo-a84G8x.png",
+      "date": "2026-12-20",
+      "venue": "BOOKOFFノースポート・モール店（神奈川）"
+    },
     {
       "deckId": "MESRyM-C5SXAB-MXUyyy",
       "rank": "TOP8",

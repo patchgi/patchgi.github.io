@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/214576",
-  "fetchedAt": "2026-12-20T02:43:14.310Z",
+  "fetchedAt": "2026-12-21T02:58:46.947Z",
   "decks": [
+    {
+      "deckId": "VbV5kv-UqBa0F-kkbVkw",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VbV5kv-UqBa0F-kkbVkw.png",
+      "date": "2026-12-20",
+      "venue": "竜星の嵐 高松店（香川）"
+    },
     {
       "deckId": "H9LNNg-UXXLcF-gninnL",
       "rank": "準優勝",
