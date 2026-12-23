@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-22T04:44:09.368Z",
+  "fetchedAt": "2026-12-23T03:55:27.710Z",
   "decks": [
+    {
+      "deckId": "nLLnnn-UMCoZP-QgL9ng",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nLLnnn-UMCoZP-QgL9ng.png",
+      "date": "2026-12-22",
+      "venue": "青馬堂矢向店（神奈川）"
+    },
+    {
+      "deckId": "KGD8Jx-KEbLap-c88J88",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/KGD8Jx-KEbLap-c88J88.png",
+      "date": "2026-12-22",
+      "venue": "スキップ玉出店（大阪）"
+    },
+    {
+      "deckId": "Hng6n9-Gr4Rfj-n9HLnL",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Hng6n9-Gr4Rfj-n9HLnL.png",
+      "date": "2026-12-22",
+      "venue": "福福トレカ 秋葉原店（東京）"
+    },
     {
       "deckId": "Xyy3pR-rDmi8d-pyMMpy",
       "rank": "優勝",

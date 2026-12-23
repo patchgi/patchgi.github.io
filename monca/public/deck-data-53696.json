@@ -1,7 +1,35 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-22T04:44:13.284Z",
+  "fetchedAt": "2026-12-23T03:55:29.527Z",
   "decks": [
+    {
+      "deckId": "RypyR2-uKKk9K-My2y2y",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RypyR2-uKKk9K-My2y2y.png",
+      "date": "2026-12-22",
+      "venue": "青馬堂矢向店（神奈川）"
+    },
+    {
+      "deckId": "kkkbFk-Jy8fpN-1VkFkV",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkkbFk-Jy8fpN-1VkFkV.png",
+      "date": "2026-12-22",
+      "venue": "青馬堂矢向店（神奈川）"
+    },
+    {
+      "deckId": "HnnnQn-6Q2omv-9gQLn9",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/HnnnQn-6Q2omv-9gQLn9.png",
+      "date": "2026-12-22",
+      "venue": "福福トレカ 秋葉原店（東京）"
+    },
+    {
+      "deckId": "MRyMSp-fQa1EP-yyyXpX",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MRyMSp-fQa1EP-yyyXpX.png",
+      "date": "2026-12-22",
+      "venue": "竜のしっぽ 布施店（大阪）"
+    },
     {
       "deckId": "py3MpR-tetMJS-yyyyMM",
       "rank": "TOP4",

@@ -1,7 +1,21 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-22T04:44:13.145Z",
+  "fetchedAt": "2026-12-23T03:55:29.321Z",
   "decks": [
+    {
+      "deckId": "yyR2MR-3DZkd0-ppypyX",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yyR2MR-3DZkd0-ppypyX.png",
+      "date": "2026-12-22",
+      "venue": "福福トレカ 秋葉原店（東京）"
+    },
+    {
+      "deckId": "LnLnLL-wpOldG-nH9ign",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LnLnLL-wpOldG-nH9ign.png",
+      "date": "2026-12-22",
+      "venue": "バトロコ 柏駅前（千葉）"
+    },
     {
       "deckId": "k5VVFd-In3r0p-VkFFkb",
       "rank": "準優勝",
