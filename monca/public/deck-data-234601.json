@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-23T03:55:29.321Z",
+  "fetchedAt": "2026-12-24T03:58:48.346Z",
   "decks": [
+    {
+      "deckId": "p3yUyy-Byix1V-RXyEMp",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/p3yUyy-Byix1V-RXyEMp.png",
+      "date": "2026-12-23",
+      "venue": "GIRAFULL京都店（京都）"
+    },
     {
       "deckId": "yyR2MR-3DZkd0-ppypyX",
       "rank": "TOP4",
