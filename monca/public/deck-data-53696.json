@@ -1,7 +1,21 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-24T03:58:48.551Z",
+  "fetchedAt": "2026-12-25T03:45:11.036Z",
   "decks": [
+    {
+      "deckId": "5wFVkV-W4ciDk-bkkdfv",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/5wFVkV-W4ciDk-bkkdfv.png",
+      "date": "2026-12-24",
+      "venue": "秋葉原チェルモ（東京）"
+    },
+    {
+      "deckId": "kFVkVk-RbVPCh-VkVf5b",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kFVkVk-RbVPCh-VkVf5b.png",
+      "date": "2026-12-24",
+      "venue": "BOOKOFF奈良法華寺店（奈良）"
+    },
     {
       "deckId": "RypyR2-uKKk9K-My2y2y",
       "rank": "TOP4",

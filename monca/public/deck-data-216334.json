@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-24T03:58:47.625Z",
+  "fetchedAt": "2026-12-25T03:45:10.370Z",
   "decks": [
+    {
+      "deckId": "k1Vk1F-arprXW-k5bkvk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/k1Vk1F-arprXW-k5bkvk.png",
+      "date": "2026-12-24",
+      "venue": "BOOKOFF奈良法華寺店（奈良）"
+    },
     {
       "deckId": "3pyXyX-N1x2rQ-XSMRyy",
       "rank": "TOP4",

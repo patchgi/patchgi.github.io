@@ -1,7 +1,42 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-24T03:58:48.346Z",
+  "fetchedAt": "2026-12-25T03:45:10.889Z",
   "decks": [
+    {
+      "deckId": "5Vkbkk-tfJiDt-5FkVFf",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/5Vkbkk-tfJiDt-5FkVFf.png",
+      "date": "2026-12-24",
+      "venue": "秋葉原チェルモ（東京）"
+    },
+    {
+      "deckId": "ccc8xa-VNEMRO-8G4DD8",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ccc8xa-VNEMRO-8G4DD8.png",
+      "date": "2026-12-24",
+      "venue": "ドラゴンスター町田店（東京）"
+    },
+    {
+      "deckId": "nnnNPn-WowMQh-9QnLLL",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nnnNPn-WowMQh-9QnLLL.png",
+      "date": "2026-12-24",
+      "venue": "ドラゴンスター日本橋3号店（大阪）"
+    },
+    {
+      "deckId": "Y8Gx4c-70o6mA-888DY8",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Y8Gx4c-70o6mA-888DY8.png",
+      "date": "2026-12-24",
+      "venue": "ドラゴンスター日本橋3号店（大阪）"
+    },
+    {
+      "deckId": "wkFkkf-cxht4G-kkVbbf",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/wkFkkf-cxht4G-kkVbbf.png",
+      "date": "2026-12-24",
+      "venue": "BOOKOFF奈良法華寺店（奈良）"
+    },
     {
       "deckId": "p3yUyy-Byix1V-RXyEMp",
       "rank": "TOP8",
