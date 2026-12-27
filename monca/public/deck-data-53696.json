@@ -1,7 +1,63 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/53696",
-  "fetchedAt": "2026-12-26T03:43:04.169Z",
+  "fetchedAt": "2026-12-27T03:15:47.129Z",
   "decks": [
+    {
+      "deckId": "EyXpE2-Iw1lTR-EyyRMp",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/EyXpE2-Iw1lTR-EyyRMp.png",
+      "date": "2026-12-26",
+      "venue": "カードゲームショップ オレタン 岡山本店（岡山）"
+    },
+    {
+      "deckId": "LN9LQP-2l6kmb-NL9nnn",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LN9LQP-2l6kmb-NL9nnn.png",
+      "date": "2026-12-26",
+      "venue": "駿河屋本店駿河屋ビル（静岡）"
+    },
+    {
+      "deckId": "RXy3XM-tJ1Z1z-XMSyyy",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/RXy3XM-tJ1Z1z-XMSyyy.png",
+      "date": "2026-12-26",
+      "venue": "青馬堂本店（神奈川）"
+    },
+    {
+      "deckId": "Ln6LgL-ll4pF2-N9HgHn",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Ln6LgL-ll4pF2-N9HgHn.png",
+      "date": "2026-12-26",
+      "venue": "青馬堂本店（神奈川）"
+    },
+    {
+      "deckId": "pyRMRR-eG7KVn-yyRMMp",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pyRMRR-eG7KVn-yyRMMp.png",
+      "date": "2026-12-26",
+      "venue": "宝島 可児店（岐阜）"
+    },
+    {
+      "deckId": "F1V1kk-kCjLUT-5wkvfb",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/F1V1kk-kCjLUT-5wkvfb.png",
+      "date": "2026-12-26",
+      "venue": "ブックオフ武蔵小金井（東京）"
+    },
+    {
+      "deckId": "Pnn9gL-uIqJ7u-9iLHgn",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Pnn9gL-uIqJ7u-9iLHgn.png",
+      "date": "2026-12-26",
+      "venue": "BOOKOFF町田中央通り店（本・ホビー館）（東京）"
+    },
+    {
+      "deckId": "bkvFbV-pFOivz-5kvk1k",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/bkvFbV-pFOivz-5kvk1k.png",
+      "date": "2026-12-26",
+      "venue": "ブックエース小名浜住吉店（福島）"
+    },
     {
       "deckId": "5wFVkV-W4ciDk-bkkdfv",
       "rank": "優勝",

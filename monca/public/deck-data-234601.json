@@ -1,7 +1,56 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-26T03:43:04.009Z",
+  "fetchedAt": "2026-12-27T03:15:46.949Z",
   "decks": [
+    {
+      "deckId": "dkvV5f-UIdmmV-kkbkkw",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/dkvV5f-UIdmmV-kkbkkw.png",
+      "date": "2026-12-26",
+      "venue": "駿河屋本店駿河屋ビル（静岡）"
+    },
+    {
+      "deckId": "MRyySy-FRKQnO-yX2yMy",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MRyySy-FRKQnO-yX2yMy.png",
+      "date": "2026-12-26",
+      "venue": "Wonder GOO 古河店（茨城）"
+    },
+    {
+      "deckId": "8G48cx-P8pJ3o-Y8xxGc",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8G48cx-P8pJ3o-Y8xxGc.png",
+      "date": "2026-12-26",
+      "venue": "BOOKOFF町田中央通り店（本・ホビー館）（東京）"
+    },
+    {
+      "deckId": "nn9nn6-Re04XG-QNnLQ9",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nn9nn6-Re04XG-QNnLQ9.png",
+      "date": "2026-12-26",
+      "venue": "BOOKOFF町田中央通り店（本・ホビー館）（東京）"
+    },
+    {
+      "deckId": "S3ySRM-hxTOkq-yS2yMy",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/S3ySRM-hxTOkq-yS2yMy.png",
+      "date": "2026-12-26",
+      "venue": "トイニティ長岡E・PLAZA店（新潟）"
+    },
+    {
+      "deckId": "nQPnLL-uMceRr-9HL9LL",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nQPnLL-uMceRr-9HL9LL.png",
+      "date": "2026-12-26",
+      "venue": "トイニティ長岡E・PLAZA店（新潟）"
+    },
+    {
+      "deckId": "5Vkkbv-m34u4R-vVkvbk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/5Vkkbv-m34u4R-vVkvbk.png",
+      "date": "2026-12-26",
+      "venue": "トイニティ長岡E・PLAZA店（新潟）"
+    },
     {
       "deckId": "5Vkbkk-tfJiDt-5FkVFf",
       "rank": "TOP8",

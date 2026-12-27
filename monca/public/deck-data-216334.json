@@ -1,7 +1,35 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-26T03:43:03.454Z",
+  "fetchedAt": "2026-12-27T03:15:46.448Z",
   "decks": [
+    {
+      "deckId": "MSRpXR-iEO4lR-M2yyyp",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MSRpXR-iEO4lR-M2yyyp.png",
+      "date": "2026-12-26",
+      "venue": "BOOKOFF307号枚方池之宮店（大阪）"
+    },
+    {
+      "deckId": "x8Y88G-RvmB6R-KDY84Y",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/x8Y88G-RvmB6R-KDY84Y.png",
+      "date": "2026-12-26",
+      "venue": "カードゲームショップ オレタン 岡山本店（岡山）"
+    },
+    {
+      "deckId": "kkkFFv-cVlKGh-bVFfbF",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkkFFv-cVlKGh-bVFfbF.png",
+      "date": "2026-12-26",
+      "venue": "KCC（埼玉）"
+    },
+    {
+      "deckId": "pp2pRM-fjpGjL-MUyyRy",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pp2pRM-fjpGjL-MUyyRy.png",
+      "date": "2026-12-26",
+      "venue": "ブックエース小名浜住吉店（福島）"
+    },
     {
       "deckId": "k1Vk1F-arprXW-k5bkvk",
       "rank": "TOP8",
