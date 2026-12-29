@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/285277",
-  "fetchedAt": "2026-12-28T03:46:56.542Z",
+  "fetchedAt": "2026-12-29T05:11:32.952Z",
   "decks": [
+    {
+      "deckId": "888xGK-5KZrJz-4ac488",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/888xGK-5KZrJz-4ac488.png",
+      "date": "2026-12-26",
+      "venue": "BOOKOFF 248号西友岡崎店（愛知）"
+    },
     {
       "deckId": "yS2y2y-JKiR1K-R3MXyM",
       "rank": "TOP8",

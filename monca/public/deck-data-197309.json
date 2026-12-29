@@ -1,7 +1,42 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/197309",
-  "fetchedAt": "2026-12-28T03:46:55.853Z",
+  "fetchedAt": "2026-12-29T05:11:32.350Z",
   "decks": [
+    {
+      "deckId": "yMM3RR-SfX36A-y3Syy2",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yMM3RR-SfX36A-y3Syy2.png",
+      "date": "2026-12-27",
+      "venue": "BOOKOFF町田中央通り店（東京）"
+    },
+    {
+      "deckId": "VkkbbV-cgwcZZ-V5wkfV",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VkkbbV-cgwcZZ-V5wkfV.png",
+      "date": "2026-12-27",
+      "venue": "シーガル郡山店（福島）"
+    },
+    {
+      "deckId": "LnQnni-hZkC3L-N9LP9L",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LnQnni-hZkC3L-N9LP9L.png",
+      "date": "2026-12-27",
+      "venue": "シーガル郡山店（福島）"
+    },
+    {
+      "deckId": "f5kbVV-4A97gD-VVkkvk",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/f5kbVV-4A97gD-VVkkvk.png",
+      "date": "2026-12-26",
+      "venue": "トレカショップKCC（埼玉）"
+    },
+    {
+      "deckId": "i9nLiL-xHfeqV-gLn9nN",
+      "rank": "準優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/i9nLiL-xHfeqV-gLn9nN.png",
+      "date": "2026-12-26",
+      "venue": "TSUTAYA小名浜住吉店（福島）"
+    },
     {
       "deckId": "NngH6P-FS0PM5-in9LnL",
       "rank": "TOP4",

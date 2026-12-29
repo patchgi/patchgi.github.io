@@ -1,7 +1,21 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-28T03:46:55.374Z",
+  "fetchedAt": "2026-12-29T05:11:31.944Z",
   "decks": [
+    {
+      "deckId": "pyMSpy-ju1gBC-UyMyER",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pyMSpy-ju1gBC-UyMyER.png",
+      "date": "2026-12-28",
+      "venue": "青馬堂本店（神奈川）"
+    },
+    {
+      "deckId": "9QHg9g-FwCpb3-9nPNQg",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9QHg9g-FwCpb3-9nPNQg.png",
+      "date": "2026-12-28",
+      "venue": "青馬堂本店（神奈川）"
+    },
     {
       "deckId": "MppySS-22JRkM-RyyXEM",
       "rank": "準優勝",
