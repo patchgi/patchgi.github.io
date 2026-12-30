@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/216334",
-  "fetchedAt": "2026-12-29T05:11:32.730Z",
+  "fetchedAt": "2026-12-30T04:00:15.638Z",
   "decks": [
+    {
+      "deckId": "MppyR2-Uybd5X-Sy3EyS",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MppyR2-Uybd5X-Sy3EyS.png",
+      "date": "2026-12-29",
+      "venue": "TSUTAYA光吉店（大分）"
+    },
     {
       "deckId": "MSRpXR-iEO4lR-M2yyyp",
       "rank": "TOP8",

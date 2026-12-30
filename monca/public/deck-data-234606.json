@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234606",
-  "fetchedAt": "2026-12-29T05:11:33.729Z",
+  "fetchedAt": "2026-12-30T04:00:16.544Z",
   "decks": [
+    {
+      "deckId": "LHig6L-8Zl3jX-nn9nHg",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LHig6L-8Zl3jX-nn9nHg.png",
+      "date": "2026-12-27",
+      "venue": "BOOKOFF イオン橋本（神奈川）"
+    },
     {
       "deckId": "ngL6nP-kYrTnp-nLLg9g",
       "rank": "TOP8",

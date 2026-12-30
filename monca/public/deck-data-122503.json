@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-29T05:11:31.944Z",
+  "fetchedAt": "2026-12-30T04:00:14.938Z",
   "decks": [
+    {
+      "deckId": "NngLg6-WfgN0v-n9LQLn",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/NngLg6-WfgN0v-n9LQLn.png",
+      "date": "2026-12-29",
+      "venue": "ブックオフ武蔵小金井（東京）"
+    },
     {
       "deckId": "pyMSpy-ju1gBC-UyMyER",
       "rank": "優勝",
