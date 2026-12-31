@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234606",
-  "fetchedAt": "2026-12-30T04:00:16.544Z",
+  "fetchedAt": "2026-12-31T04:11:08.367Z",
   "decks": [
+    {
+      "deckId": "XyppMy-1VKXLY-RyXpyM",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/XyppMy-1VKXLY-RyXpyM.png",
+      "date": "2026-12-30",
+      "venue": "青馬堂本店（神奈川）"
+    },
     {
       "deckId": "LHig6L-8Zl3jX-nn9nHg",
       "rank": "TOP8",

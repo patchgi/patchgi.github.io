@@ -1,7 +1,28 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-30T04:00:16.192Z",
+  "fetchedAt": "2026-12-31T04:11:07.980Z",
   "decks": [
+    {
+      "deckId": "G48xx8-u8y5U1-a8Gxx4",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/G48xx8-u8y5U1-a8Gxx4.png",
+      "date": "2026-12-30",
+      "venue": "青馬堂本店（神奈川）"
+    },
+    {
+      "deckId": "kkkkkv-VPdW90-bkfvVw",
+      "rank": "優勝",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkkkkv-VPdW90-bkfvVw.png",
+      "date": "2026-12-30",
+      "venue": "ブックオフイオン橋本（神奈川）"
+    },
+    {
+      "deckId": "48G4aG-hrivdM-8cxY88",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/48G4aG-hrivdM-8cxY88.png",
+      "date": "2026-12-30",
+      "venue": "ブックオフイオン橋本（神奈川）"
+    },
     {
       "deckId": "D88K8x-pPlcE5-Gx8a88",
       "rank": "準優勝",

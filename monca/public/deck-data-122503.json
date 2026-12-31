@@ -1,7 +1,21 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/122503",
-  "fetchedAt": "2026-12-30T04:00:14.938Z",
+  "fetchedAt": "2026-12-31T04:11:06.519Z",
   "decks": [
+    {
+      "deckId": "Ff5FVf-reb38C-bkfvVk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Ff5FVf-reb38C-bkfvVk.png",
+      "date": "2026-12-30",
+      "venue": "ドラゴンスター日本橋2号店（大阪）"
+    },
+    {
+      "deckId": "f5fk5b-U8fiST-FkFVwk",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/f5fk5b-U8fiST-FkFVwk.png",
+      "date": "2026-12-30",
+      "venue": "玉島店（岡山）"
+    },
     {
       "deckId": "NngLg6-WfgN0v-n9LQLn",
       "rank": "TOP4",

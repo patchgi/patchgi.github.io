@@ -1,7 +1,14 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/197309",
-  "fetchedAt": "2026-12-30T04:00:15.300Z",
+  "fetchedAt": "2026-12-31T04:11:06.951Z",
   "decks": [
+    {
+      "deckId": "cJ8GYx-HDQPIx-x8K88J",
+      "rank": "TOP4",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/cJ8GYx-HDQPIx-x8K88J.png",
+      "date": "2026-12-30",
+      "venue": "【CARDBOX】玉島店（岡山）"
+    },
     {
       "deckId": "pE2yyM-KLGUZg-XpyRMM",
       "rank": "TOP8",
