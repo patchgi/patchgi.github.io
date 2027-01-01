@@ -1,726 +1,733 @@
 {
   "sourceUrl": "https://pokecabook.com/archives/234601",
-  "fetchedAt": "2026-12-31T04:11:07.980Z",
+  "fetchedAt": "2027-01-01T04:29:36.636Z",
   "decks": [
+    {
+      "deckId": "FFVvkb-FhoMhz-fFVkFw",
+      "rank": "TOP8",
+      "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/FFVvkb-FhoMhz-fFVkFw.png",
+      "date": "2027-12-30",
+      "venue": "宝島 高蔵寺店（愛知）"
+    },
     {
       "deckId": "G48xx8-u8y5U1-a8Gxx4",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/G48xx8-u8y5U1-a8Gxx4.png",
-      "date": "2026-12-30",
+      "date": "2027-12-30",
       "venue": "青馬堂本店（神奈川）"
     },
     {
       "deckId": "kkkkkv-VPdW90-bkfvVw",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkkkkv-VPdW90-bkfvVw.png",
-      "date": "2026-12-30",
+      "date": "2027-12-30",
       "venue": "ブックオフイオン橋本（神奈川）"
     },
     {
       "deckId": "48G4aG-hrivdM-8cxY88",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/48G4aG-hrivdM-8cxY88.png",
-      "date": "2026-12-30",
+      "date": "2027-12-30",
       "venue": "ブックオフイオン橋本（神奈川）"
     },
     {
       "deckId": "D88K8x-pPlcE5-Gx8a88",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/D88K8x-pPlcE5-Gx8a88.png",
-      "date": "2026-12-29",
+      "date": "2027-12-29",
       "venue": "ブックオフ武蔵小金井（東京）"
     },
     {
       "deckId": "gLHn9Q-FzTM4Y-9nnnLn",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gLHn9Q-FzTM4Y-9nnnLn.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "カードゲームのシーガル郡山店（福島）"
     },
     {
       "deckId": "8G8G88-c7bbcq-KJ8x8Y",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8G8G88-c7bbcq-KJ8x8Y.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "カードショップホビビ 豊田VITS店（愛知）"
     },
     {
       "deckId": "vkfVkF-XCnZ43-kbVFdw",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/vkfVkF-XCnZ43-kbVFdw.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "竜星のPAO町田店（東京）"
     },
     {
       "deckId": "g9HPLn-0qxuFH-9nHnLP",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/g9HPLn-0qxuFH-9nHnLP.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "バトロコ 藤沢駅北口（神奈川）"
     },
     {
       "deckId": "nQ6HnL-5OULP6-ni9Lg9",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nQ6HnL-5OULP6-ni9Lg9.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "三洋堂書店 新開橋店（愛知）"
     },
     {
       "deckId": "L9gnnL-RzhhQh-nLP9n9",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/L9gnnL-RzhhQh-nLP9n9.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "ブックオフイオン橋本（神奈川）"
     },
     {
       "deckId": "yMRyyM-AFT3CR-RXRXMy",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yMRyyM-AFT3CR-RXRXMy.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "ブックエース勝田東石川店（茨城）"
     },
     {
       "deckId": "MyMSEM-d5mrSJ-pyyRUX",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MyMSEM-d5mrSJ-pyyRUX.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "カードショップ裁龍（茨城）"
     },
     {
       "deckId": "xc8xG8-02DXKw-Ja8Y8c",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xc8xG8-02DXKw-Ja8Y8c.png",
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "venue": "宝島 長久手店（愛知）"
     },
     {
       "deckId": "dkvV5f-UIdmmV-kkbkkw",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/dkvV5f-UIdmmV-kkbkkw.png",
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "venue": "駿河屋本店駿河屋ビル（静岡）"
     },
     {
       "deckId": "MRyySy-FRKQnO-yX2yMy",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MRyySy-FRKQnO-yX2yMy.png",
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "venue": "Wonder GOO 古河店（茨城）"
     },
     {
       "deckId": "8G48cx-P8pJ3o-Y8xxGc",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8G48cx-P8pJ3o-Y8xxGc.png",
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "venue": "BOOKOFF町田中央通り店（本・ホビー館）（東京）"
     },
     {
       "deckId": "nn9nn6-Re04XG-QNnLQ9",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nn9nn6-Re04XG-QNnLQ9.png",
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "venue": "BOOKOFF町田中央通り店（本・ホビー館）（東京）"
     },
     {
       "deckId": "S3ySRM-hxTOkq-yS2yMy",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/S3ySRM-hxTOkq-yS2yMy.png",
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "venue": "トイニティ長岡E・PLAZA店（新潟）"
     },
     {
       "deckId": "nQPnLL-uMceRr-9HL9LL",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nQPnLL-uMceRr-9HL9LL.png",
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "venue": "トイニティ長岡E・PLAZA店（新潟）"
     },
     {
       "deckId": "5Vkkbv-m34u4R-vVkvbk",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/5Vkkbv-m34u4R-vVkvbk.png",
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "venue": "トイニティ長岡E・PLAZA店（新潟）"
     },
     {
       "deckId": "5Vkbkk-tfJiDt-5FkVFf",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/5Vkbkk-tfJiDt-5FkVFf.png",
-      "date": "2026-12-24",
+      "date": "2027-12-24",
       "venue": "秋葉原チェルモ（東京）"
     },
     {
       "deckId": "ccc8xa-VNEMRO-8G4DD8",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ccc8xa-VNEMRO-8G4DD8.png",
-      "date": "2026-12-24",
+      "date": "2027-12-24",
       "venue": "ドラゴンスター町田店（東京）"
     },
     {
       "deckId": "nnnNPn-WowMQh-9QnLLL",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nnnNPn-WowMQh-9QnLLL.png",
-      "date": "2026-12-24",
+      "date": "2027-12-24",
       "venue": "ドラゴンスター日本橋3号店（大阪）"
     },
     {
       "deckId": "Y8Gx4c-70o6mA-888DY8",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Y8Gx4c-70o6mA-888DY8.png",
-      "date": "2026-12-24",
+      "date": "2027-12-24",
       "venue": "ドラゴンスター日本橋3号店（大阪）"
     },
     {
       "deckId": "wkFkkf-cxht4G-kkVbbf",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/wkFkkf-cxht4G-kkVbbf.png",
-      "date": "2026-12-24",
+      "date": "2027-12-24",
       "venue": "BOOKOFF奈良法華寺店（奈良）"
     },
     {
       "deckId": "p3yUyy-Byix1V-RXyEMp",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/p3yUyy-Byix1V-RXyEMp.png",
-      "date": "2026-12-23",
+      "date": "2027-12-23",
       "venue": "GIRAFULL京都店（京都）"
     },
     {
       "deckId": "yyR2MR-3DZkd0-ppypyX",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yyR2MR-3DZkd0-ppypyX.png",
-      "date": "2026-12-22",
+      "date": "2027-12-22",
       "venue": "福福トレカ 秋葉原店（東京）"
     },
     {
       "deckId": "LnLnLL-wpOldG-nH9ign",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LnLnLL-wpOldG-nH9ign.png",
-      "date": "2026-12-22",
+      "date": "2027-12-22",
       "venue": "バトロコ 柏駅前（千葉）"
     },
     {
       "deckId": "k5VVFd-In3r0p-VkFFkb",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/k5VVFd-In3r0p-VkFFkb.png",
-      "date": "2026-12-21",
+      "date": "2027-12-21",
       "venue": "VOW（滋賀）"
     },
     {
       "deckId": "x8cG4x-J6jcQE-8x8888",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/x8cG4x-J6jcQE-8x8888.png",
-      "date": "2026-12-21",
+      "date": "2027-12-21",
       "venue": "VOW（滋賀）"
     },
     {
       "deckId": "kfdkVb-h7nYT7-FVkwkv",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kfdkVb-h7nYT7-FVkwkv.png",
-      "date": "2026-12-21",
+      "date": "2027-12-21",
       "venue": "VOW（滋賀）"
     },
     {
       "deckId": "Qgn9gL-A6H13M-9nnn6H",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Qgn9gL-A6H13M-9nnn6H.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "遊ING博多店（福岡）"
     },
     {
       "deckId": "L6nnn9-rOhN9P-QLLNnn",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/L6nnn9-rOhN9P-QLLNnn.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "津店（三重）"
     },
     {
       "deckId": "VkkFF5-3FCBJW-FFbF5k",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VkkFF5-3FCBJW-FFbF5k.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "津店（三重）"
     },
     {
       "deckId": "kVdfVV-JPe57Q-kbbwkF",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kVdfVV-JPe57Q-kbbwkF.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "フルコンプ札幌駅前店（北海道）"
     },
     {
       "deckId": "nLni9Q-UJZf0e-LnnnLL",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nLni9Q-UJZf0e-LnnnLL.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "バトロコ 川崎駅前（神奈川）"
     },
     {
       "deckId": "ggnLHn-ZKM10T-Qgn9nN",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/ggnLHn-ZKM10T-Qgn9nN.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "カードショップリドル京急蒲田店（東京）"
     },
     {
       "deckId": "MRRMyS-zylnkw-EEyyMp",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MRRMyS-zylnkw-EEyyMp.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "バトロコ 柏駅前（千葉）"
     },
     {
       "deckId": "nnLg9L-tdSCg6-6LngQg",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nnLg9L-tdSCg6-6LngQg.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "ブックオフ 相模大野店（神奈川）"
     },
     {
       "deckId": "nLn66L-OJbQ2v-nL9NHL",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/nLn66L-OJbQ2v-nL9NHL.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "竜星のPAO多摩境店（東京）"
     },
     {
       "deckId": "HLLgNL-OLWdRG-nn96gL",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/HLLgNL-OLWdRG-nn96gL.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "竜星のPAO多摩境店（東京）"
     },
     {
       "deckId": "LLnggn-mftPy4-Ln9ngP",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LLnggn-mftPy4-Ln9ngP.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "竜星のPAO多摩境店（東京）"
     },
     {
       "deckId": "f1VkVV-0B6DEy-kbV1Fw",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/f1VkVV-0B6DEy-kbV1Fw.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "チェルモサード（神奈川）"
     },
     {
       "deckId": "23MyRp-4jx1Bb-MMM3Ey",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/23MyRp-4jx1Bb-MMM3Ey.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "Super KaBoS 敦賀店（福井）"
     },
     {
       "deckId": "XRyyMM-qRI4Sv-pEM2Up",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/XRyyMM-qRI4Sv-pEM2Up.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "竜のしっぽ 姫路店（兵庫）"
     },
     {
       "deckId": "Yx8GY8-D51JHT-xGx4Yc",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Yx8GY8-D51JHT-xGx4Yc.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "竜星のPAO 大宮店（埼玉）"
     },
     {
       "deckId": "fVwkfV-Kdw7H8-bkFfVV",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/fVwkfV-Kdw7H8-bkFfVV.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "ブックオフ 西尾下町店（愛知）"
     },
     {
       "deckId": "kkFkFv-aYDdGg-wbVVvk",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkFkFv-aYDdGg-wbVVvk.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "玉島店（岡山）"
     },
     {
       "deckId": "x88a8G-8WutRf-c4xK8D",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/x88a8G-8WutRf-c4xK8D.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "ドラゴンスター神戸三宮店（兵庫）"
     },
     {
       "deckId": "MppXy2-fXoeih-RyMSpy",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MppXy2-fXoeih-RyMSpy.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "カードスタジアム小禄店（沖縄）"
     },
     {
       "deckId": "kvFFVb-j0cbGM-FVk115",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kvFFVb-j0cbGM-FVk115.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "カードスタジアム小禄店（沖縄）"
     },
     {
       "deckId": "x8ax8x-wy09GE-KKGY8a",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/x8ax8x-wy09GE-KKGY8a.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "三洋堂書店 みのかも店（岐阜）"
     },
     {
       "deckId": "py2yyM-vg0cpD-R2URpy",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/py2yyM-vg0cpD-R2URpy.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "三洋堂書店 みのかも店（岐阜）"
     },
     {
       "deckId": "Hi69ni-aExabc-QnLgLL",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Hi69ni-aExabc-QnLgLL.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "トイニティ長岡E・PLAZA店（新潟）"
     },
     {
       "deckId": "LQnnPn-fh9bmR-LLLg99",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LQnnPn-fh9bmR-LLLg99.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "BOOKOFF 港北綱島西店（神奈川）"
     },
     {
       "deckId": "yp2yMp-d2LZTL-pXyyRp",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yp2yMp-d2LZTL-pXyyRp.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "宝島 多治見店（岐阜）"
     },
     {
       "deckId": "kkwFbk-yNL4DY-5kVFFV",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkwFbk-yNL4DY-5kVFFV.png",
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "venue": "BOOKOFFノースポート・モール店（神奈川）"
     },
     {
       "deckId": "VdkdbF-VXWTom-vVVkfw",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VdkdbF-VXWTom-vVVkfw.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "カードショップリドル京急蒲田店（東京）"
     },
     {
       "deckId": "iLniNL-9jCP24-NnnQ69",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/iLniNL-9jCP24-NnnQ69.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "カードショップリドル京急蒲田店（東京）"
     },
     {
       "deckId": "Pn9LLn-4JwobG-inigg6",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Pn9LLn-4JwobG-inigg6.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "BOOKOFF248号西友岡崎店（愛知）"
     },
     {
       "deckId": "x8GxaD-4bNXit-48GDxx",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/x8GxaD-4bNXit-48GDxx.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "KCC（埼玉）"
     },
     {
       "deckId": "gLnL69-BretlN-Qng6HL",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/gLnL69-BretlN-Qng6HL.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "TSUTAYA AVクラブ御領店（熊本）"
     },
     {
       "deckId": "xaJ8Ga-AZvWZd-x8Dxxa",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xaJ8Ga-AZvWZd-x8Dxxa.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "バトロコ 旭川駅前（北海道）"
     },
     {
       "deckId": "xx88D8-GLN7nS-D488Ga",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xx88D8-GLN7nS-D488Ga.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "BOOKOFF 札幌南2条店（北海道）"
     },
     {
       "deckId": "L9gLnQ-wuMxak-ni6QQ6",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/L9gLnQ-wuMxak-ni6QQ6.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "BOOKOFF 札幌南2条店（北海道）"
     },
     {
       "deckId": "yMMRyM-g6TLKI-pyRyy3",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yMMRyM-g6TLKI-pyRyy3.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "BOOKOFF SUPER BAZZAR 東千葉祐光店（千葉）"
     },
     {
       "deckId": "R3MUyS-q18fHA-pMypXM",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/R3MUyS-q18fHA-pMypXM.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "TSUTAYA 宮交シティ（宮崎）"
     },
     {
       "deckId": "kVkVV5-HSHu38-bdkkkV",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kVkVV5-HSHu38-bdkkkV.png",
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "venue": "Wonder GOO いわき鹿島店（福島）"
     },
     {
       "deckId": "6NnnQL-cibivr-ngL9L9",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/6NnnQL-cibivr-ngL9L9.png",
-      "date": "2026-12-17",
+      "date": "2027-12-17",
       "venue": "ドラゴンスター日本橋3号店（大阪）"
     },
     {
       "deckId": "8Y8xGx-d4p9uN-xc88JG",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8Y8xGx-d4p9uN-xc88JG.png",
-      "date": "2026-12-17",
+      "date": "2027-12-17",
       "venue": "ドラゴンスター日本橋3号店（大阪）"
     },
     {
       "deckId": "MMURMp-ncWAbr-MMyyMR",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MMURMp-ncWAbr-MMyyMR.png",
-      "date": "2026-12-16",
+      "date": "2027-12-16",
       "venue": "ブックオフ佐賀南部バイパス店（佐賀）"
     },
     {
       "deckId": "fkkFVf-FoZOxS-k5VFbk",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/fkkFVf-FoZOxS-k5VFbk.png",
-      "date": "2026-12-14",
+      "date": "2027-12-14",
       "venue": "BOOKOFF307号枚方池之宮店（大阪）"
     },
     {
       "deckId": "NHnHLQ-t9ooUP-Ng9Lnn",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/NHnHLQ-t9ooUP-Ng9Lnn.png",
-      "date": "2026-12-14",
+      "date": "2027-12-14",
       "venue": "秋葉原チェルモ（東京）"
     },
     {
       "deckId": "giQgLi-1Rb8PW-nN9nQL",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/giQgLi-1Rb8PW-nN9nQL.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "GIRAFULL京都店（京都）"
     },
     {
       "deckId": "D8c8xc-pC11K4-a8484G",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/D8c8xc-pC11K4-a8484G.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "バトロコミニ十和田店（青森）"
     },
     {
       "deckId": "xcGD88-3cy0ZZ-Y4YDa8",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xcGD88-3cy0ZZ-Y4YDa8.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "BOOKOFF 250号東岡山店（岡山）"
     },
     {
       "deckId": "bvFkVk-lHD0i1-VVfbkF",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/bvFkVk-lHD0i1-VVfbkF.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "BOOKOFF PLUS アミューあつぎ店（神奈川）"
     },
     {
       "deckId": "xxx884-nlDc57-8YGG4x",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xxx884-nlDc57-8YGG4x.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "メディアポリス 御殿場店（静岡）"
     },
     {
       "deckId": "MMyMyR-E7FyVo-RyypMy",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/MMyMyR-E7FyVo-RyypMy.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "メディアポリス 御殿場店（静岡）"
     },
     {
       "deckId": "2MySUy-KHVDxz-yRpM3M",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/2MySUy-KHVDxz-yRpM3M.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "カードショップ彩々 鹿児島店（鹿児島）"
     },
     {
       "deckId": "vVkFkV-8JbgN5-wVkkdb",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/vVkFkV-8JbgN5-wVkkdb.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "チェルモサード（神奈川）"
     },
     {
       "deckId": "yXpXSM-1mxzwQ-pSpMyR",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yXpXSM-1mxzwQ-pSpMyR.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "バトロコ 本厚木駅前（神奈川）"
     },
     {
       "deckId": "8G88KK-7QNwg0-D8xcxc",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/8G88KK-7QNwg0-D8xcxc.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "ビデオ100 徳島藍住店（徳島）"
     },
     {
       "deckId": "Gcc888-ZEc0oK-Dx4cxx",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/Gcc888-ZEc0oK-Dx4cxx.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "カードスタジアム小禄店（沖縄）"
     },
     {
       "deckId": "kVkfbV-T8vp5v-FVdkvv",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kVkfbV-T8vp5v-FVdkvv.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "TSUTAYA光吉店（大分）"
     },
     {
       "deckId": "VVkkkf-XyOXIT-Vbkkv5",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/VVkkkf-XyOXIT-Vbkkv5.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "TSUTAYA光吉店（大分）"
     },
     {
       "deckId": "xx8YG8-8qYO08-x88xc4",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xx8YG8-8qYO08-x88xc4.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "トイコンプ 住道店（大阪）"
     },
     {
       "deckId": "pX3yyp-6qMGSE-MyURXM",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/pX3yyp-6qMGSE-MyURXM.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "トイコンプ 住道店（大阪）"
     },
     {
       "deckId": "9giNL9-Wuo1CA-nLQnNg",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9giNL9-Wuo1CA-nLQnNg.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "バトロコ 札幌狸小路（北海道）"
     },
     {
       "deckId": "LNLHiH-rxz3PI-9nnLnn",
       "rank": "準優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/LNLHiH-rxz3PI-9nnLnn.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "カードショップ裁龍（茨城）"
     },
     {
       "deckId": "yX3RME-yxul6w-MMXypy",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/yX3RME-yxul6w-MMXypy.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "CARDBOXアリオン塩冶店（島根）"
     },
     {
       "deckId": "xGxx8a-DYHWhM-Gx8D8c",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/xGxx8a-DYHWhM-Gx8D8c.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "フルコンプ札幌駅前店（北海道）"
     },
     {
       "deckId": "kF5wVf-mD4nj3-VkVVkb",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kF5wVf-mD4nj3-VkVVkb.png",
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "venue": "ブックオフ武蔵小金井（東京）"
     },
     {
       "deckId": "kkVbFk-NTf2AP-w5bVFb",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kkVbFk-NTf2AP-w5bVFb.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "カードショップリドル京急蒲田店（東京）"
     },
     {
       "deckId": "2yRyS3-ViYo8Y-ppXMMR",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/2yRyS3-ViYo8Y-ppXMMR.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "下関店（山口）"
     },
     {
       "deckId": "kfkbkd-OzA13U-kVkVVf",
       "rank": "優勝",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/kfkbkd-OzA13U-kVkVVf.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "TSUTAYA嵐山店（埼玉）"
     },
     {
       "deckId": "XyMMyM-PMdWft-MR3ypy",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/XyMMyM-PMdWft-MR3ypy.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "TSUTAYA嵐山店（埼玉）"
     },
     {
       "deckId": "SpMyRS-wNAweb-SyyMM2",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/SpMyRS-wNAweb-SyyMM2.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "三洋堂書店 新開橋店（愛知）"
     },
     {
       "deckId": "y2yMMM-LUuNhC-S3MXRy",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/y2yMMM-LUuNhC-S3MXRy.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "三洋堂書店 新開橋店（愛知）"
     },
     {
       "deckId": "9nnLNn-5hyy7r-HLNngQ",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9nnLNn-5hyy7r-HLNngQ.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "WonderGOO つくば店（茨城）"
     },
     {
       "deckId": "9nLLin-zHzBNP-LLgiLn",
       "rank": "TOP8",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/9nLLin-zHzBNP-LLgiLn.png",
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "venue": "BOOKOFF町田中央通り店（本・ホビー館）（東京）"
     },
     {
       "deckId": "vbVkVV-PDmtj1-FkFkkV",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/vbVkVV-PDmtj1-FkFkkV.png",
-      "date": "2026-12-11",
+      "date": "2027-12-11",
       "venue": "オレタン福岡天神店（福岡）"
     },
     {
       "deckId": "g69LiQ-6UFhEx-nPHLgn",
       "rank": "TOP4",
       "imageUrl": "https://www.pokemon-card.com/deck/deckView.php/deckID/g69LiQ-6UFhEx-nPHLgn.png",
-      "date": "2026-12-10",
+      "date": "2027-12-10",
       "venue": "ドラゴンスター日本橋3号店（大阪）"
     }
   ]
